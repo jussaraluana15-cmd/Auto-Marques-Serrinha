@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auto Marques Serrinha - Agendamentos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="marca" href="index.html" aria-label="Auto Marques Serrinha — página inicial">
+      <img src="logo.png" alt="Auto Marques Serrinha — Dom Viçoso, MG" width="1536" height="1024">
+    </a>
+    <h1 class="sr-only">AUTO MARQUES SERRINHA</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="index.html#agendamento">Agendar Serviço</a>
+      <a href="lista.html">Agendamentos</a>
+    </nav>
+  </header>
+
+  <main class="container agendamentos">
+    <h2>Agendamentos Registrados</h2>
+    <div class="tabela-scroll" role="region" aria-label="Agendamentos registrados" tabindex="0">
+    <table class="tabela-agendamentos">
+      <colgroup>
+        <col class="col-id">
+        <col class="col-cliente">
+        <col class="col-telefone">
+        <col class="col-veiculo">
+        <col class="col-servico">
+        <col class="col-data">
+        <col class="col-observacoes">
+      </colgroup>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Cliente</th>
+          <th>Telefone</th>
+          <th>Veículo / Placa</th>
+          <th>Serviço</th>
+          <th>Data / Hora</th>
+          <th>Observações</th>
+        </tr>
+      </thead>
+      <tbody id="tabelaAgendamentos">
+      </tbody>
+    </table>
+    </div>
+  </main>
+
+  <footer class="rodape-imagem">
+    <img src="oficina.png" alt="Ilustração da Auto Marques Serrinha com a oficina, três pessoas e veículos." width="1536" height="1024">
+    <p>Auto Marques Serrinha · Dom Viçoso – MG</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auto Marques Serrinha - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="marca" href="index.html" aria-label="Auto Marques Serrinha — página inicial">
+      <img src="logo.png" alt="Auto Marques Serrinha — Dom Viçoso, MG" width="1536" height="1024">
+    </a>
+    <h1 class="sr-only">AUTO MARQUES SERRINHA</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#agendamento">Agendar Serviço</a>
+      <a href="lista.html">Agendamentos</a>
+    </nav>
+  </header>
+
+  <section class="banner">
+    <p class="proposta">Agendamento de serviços e organização do atendimento</p>
+    <h2>CUIDAMOS DO SEU CARRO, COMO SE FOSSE NOSSO.</h2>
+    <p>Serviços e reparos de qualidade para o seu veículo.</p>
+  </section>
+
+  <section class="diferenciais">
+    <div class="card">Valores Acessíveis</div>
+    <div class="card">Serviços de Qualidade</div>
+    <div class="card">Mecânicos Experientes</div>
+  </section>
+
+  <section class="institucional">
+    <h3>Missão</h3>
+    <p>Oferecer serviços automotivos com qualidade, confiança e eficiência, garantindo a segurança e a satisfação dos clientes por meio de um atendimento responsável e soluções acessíveis para manutenção preventiva e corretiva.</p>
+    <h3>Visão</h3>
+    <p>Ser referência na região de Dom Viçoso – MG em serviços automotivos, reconhecido pela excelência no atendimento, qualidade dos serviços prestados e compromisso com nossos clientes.</p>
+    <h3>Valores</h3>
+    <p>Compromisso com a qualidade, honestidade e transparência, respeito aos clientes, agilidade no atendimento, segurança e confiança, preço justo e responsabilidade e profissionalismo.</p>
+  </section>
+
+  <section class="servicos">
+    <h3>Nossos Serviços</h3>
+    <ul>
+      <li>Manutenção de Veículos (Mecânica Geral e Troca de Óleo)</li>
+      <li>Borracharia</li>
+      <li>Lava Rápido</li>
+      <li>Guincho 24 Horas</li>
+      <li>Serviços de Solda</li>
+      <li>Recarga de Bateria</li>
+    </ul>
+  </section>
+
+  <section id="agendamento" class="container">
+    <h2>Agendamento de Serviços</h2>
+    <form id="formAgendamento">
+      <label for="nome_cliente">Nome do Cliente:</label>
+      <input type="text" id="nome_cliente" maxlength="100" required>
+
+      <label for="telefone">Telefone / WhatsApp:</label>
+      <input type="tel" id="telefone" maxlength="20" placeholder="(35) 99999-9999" required>
+
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" maxlength="100">
+
+      <label for="veiculo">Modelo do Veículo:</label>
+      <input type="text" id="veiculo" maxlength="100" placeholder="Ex: Fiat Uno 1.0" required>
+
+      <label for="placa">Placa (7 caracteres):</label>
+      <input type="text" id="placa" maxlength="7" placeholder="ABC1D23" required>
+
+      <label for="servico">Serviço Desejado:</label>
+      <select id="servico" required>
+        <option value="">Selecione...</option>
+        <option value="Mecânica / Revisão">Mecânica / Revisão</option>
+        <option value="Borracharia">Borracharia</option>
+        <option value="Lava Rápido">Lava Rápido</option>
+        <option value="Troca de Óleo e Filtro">Troca de Óleo e Filtro</option>
+        <option value="Guincho 24h">Guincho 24h</option>
+        <option value="Serviços de Solda">Serviços de Solda</option>
+        <option value="Recarga de Bateria">Recarga de Bateria</option>
+      </select>
+
+      <label for="data_agendamento">Data Desejada:</label>
+      <input type="date" id="data_agendamento" required>
+
+      <label for="horario">Horário Desejado:</label>
+      <input type="time" id="horario" required>
+
+      <label for="observacoes">Observações:</label>
+      <textarea id="observacoes" rows="3"></textarea>
+
+      <button type="submit" class="btn">Confirmar Agendamento</button>
+    </form>
+  </section>
+
+  <footer>
+    <p><strong>Endereço:</strong> Centro, S/N, Dom Viçoso – MG | CEP: 37474-000</p>
+    <p><strong>Telefones / WhatsApp:</strong> (35) 99892-7525 | (35) 99853-1164</p>
+    <p><strong>E-mail:</strong> auto.marquesserrinha@gmail.com</p>
+    <p><strong>Funcionamento:</strong> Seg – Sáb: 08:00 – 18:00 | Domingo Fechado</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

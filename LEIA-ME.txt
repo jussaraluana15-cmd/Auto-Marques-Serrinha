@@ -1,0 +1,41 @@
+AUTO MARQUES SERRINHA - SPRINT 3
+
+Mesma técnica do Previne: HTML, CSS, JavaScript, Python e SQLite.
+Sem framework, sem pacotes adicionais e sem servidor de banco separado.
+Todos os dez arquivos ficam juntos nesta pasta.
+
+index.html       Página inicial com formulário de agendamento.
+lista.html       Consulta dos agendamentos.
+style.css        Visual do site e identificação da oficina.
+logo.png         Marca usada no cabeçalho.
+oficina.png      Imagem fornecida, exibida no rodapé dos agendamentos.
+script.js        Comportamento das telas e comunicação com o servidor.
+servidor.py      Servidor Python e gravação/consulta em SQL.
+banco.db         Banco SQLite, entregue vazio.
+schema.sql       Script de criação da tabela.
+LEIA-ME.txt      Estas instruções.
+
+COMO EXECUTAR
+1. Com Python 3 instalado, abra o terminal nesta pasta.
+2. Execute: python servidor.py
+3. Abra no navegador: http://127.0.0.1:8000
+4. Para encerrar, pressione Ctrl+C no terminal.
+
+O servidor cria o banco e a tabela automaticamente caso não existam.
+Não é preciso importar SQL, instalar bibliotecas ou configurar senha.
+Preserve banco.db para manter os agendamentos.
+Não abra o HTML por duplo clique ou Live Server: inicie o servidor acima.
+
+COMO DEMONSTRAR
+No cabeçalho, clique em Agendar Serviço para ir ao formulário na Home.
+Cadastre dados fictícios e confira a lista. Abra banco.db em um visualizador
+SQLite para mostrar o mesmo registro na tabela Agendamentos.
+Os registros permanecem após fechar e reabrir o servidor.
+Não há gravação em localStorage.
+
+PARA O GITHUB
+Envie os dez arquivos desta pasta, mantendo todos juntos.
+O banco fornecido está vazio: não publique dados reais de clientes.
+Descompacte o ZIP antes de enviar os arquivos.
+O repositório guarda o código; a demonstração funciona pelo servidor local.
+O PowerPoint e o Trello existentes não foram modificados.
